@@ -1,0 +1,182 @@
+[
+  {
+    "password": "a",
+    "expected_strength": 0,
+    "expected_feedback": "Type a password...",
+    "test_case": "Single character"
+  },
+  {
+    "password": "password",
+    "expected_strength": 1,
+    "expected_feedback": "Weak Password",
+    "test_case": "Common weak password"
+  },
+  {
+    "password": "Password1",
+    "expected_strength": 3,
+    "expected_feedback": "Good Password",
+    "test_case": "Mixed case with number"
+  },
+  {
+    "password": "Password1!",
+    "expected_strength": 4,
+    "expected_feedback": "Strong Password",
+    "test_case": "Strong password with all criteria"
+  },
+  {
+    "password": "MyVeryLongPassword123!@#",
+    "expected_strength": 4,
+    "expected_feedback": "Strong Password",
+    "test_case": "Very strong long password"
+  },
+  {
+    "password": "12345678",
+    "expected_strength": 1,
+    "expected_feedback": "Weak Password",
+    "test_case": "Numbers only, 8 chars"
+  },
+  {
+    "password": "ABCDEFGH",
+    "expected_strength": 2,
+    "expected_feedback": "Moderate Password",
+    "test_case": "Uppercase only, 8 chars"
+  },
+  {
+    "password": "abcdefgh",
+    "expected_strength": 1,
+    "expected_feedback": "Weak Password",
+    "test_case": "Lowercase only, 8 chars"
+  },
+  {
+    "password": "123456",
+    "expected_strength": 0,
+    "expected_feedback": "Type a password...",
+    "test_case": "Most common password"
+  },
+  {
+    "password": "qwerty",
+    "expected_strength": 0,
+    "expected_feedback": "Type a password...",
+    "test_case": "Keyboard pattern"
+  },
+  {
+    "password": "admin123",
+    "expected_strength": 2,
+    "expected_feedback": "Moderate Password",
+    "test_case": "Common admin password"
+  },
+  {
+    "password": "P@ssw0rd",
+    "expected_strength": 4,
+    "expected_feedback": "Strong Password",
+    "test_case": "Password with substitutions"
+  },
+  {
+    "password": "iloveyou",
+    "expected_strength": 1,
+    "expected_feedback": "Weak Password",
+    "test_case": "Common phrase"
+  },
+  {
+    "password": "welcome123",
+    "expected_strength": 2,
+    "expected_feedback": "Moderate Password",
+    "test_case": "Dictionary word plus numbers"
+  },
+  {
+    "password": "Tr8&nQ!pZ5Mx#7",
+    "expected_strength": 4,
+    "expected_feedback": "Strong Password",
+    "test_case": "Very strong random password"
+  },
+  {
+    "password": "MyC0mpl3x!P@ssw0rd#2024",
+    "expected_strength": 4,
+    "expected_feedback": "Strong Password",
+    "test_case": "Complex long password"
+  },
+  {
+    "password": "letmein",
+    "expected_strength": 1,
+    "expected_feedback": "Weak Password",
+    "test_case": "Common phrase password"
+  },
+  {
+    "password": "trustno1",
+    "expected_strength": 1,
+    "expected_feedback": "Weak Password",
+    "test_case": "Popular culture reference"
+  },
+  {
+    "password": "sunshine",
+    "expected_strength": 1,
+    "expected_feedback": "Weak Password",
+    "test_case": "Dictionary word"
+  },
+  {
+    "password": "111111",
+    "expected_strength": 0,
+    "expected_feedback": "Type a password...",
+    "test_case": "Repeated digits"
+  },
+  {
+    "password": "SUNSHINE",
+    "expected_strength": 2,
+    "expected_feedback": "Moderate Password",
+    "test_case": "All caps dictionary word"
+  },
+  {
+    "password": "SuNsHiNe",
+    "expected_strength": 2,
+    "expected_feedback": "Moderate Password",
+    "test_case": "Mixed case dictionary word"
+  },
+  {
+    "password": "Sunshine1",
+    "expected_strength": 3,
+    "expected_feedback": "Good Password",
+    "test_case": "Dictionary word with mixed case and number"
+  },
+  {
+    "password": "Sunshine1!",
+    "expected_strength": 4,
+    "expected_feedback": "Strong Password",
+    "test_case": "Dictionary word with all character types"
+  },
+  {
+    "password": "987654321",
+    "expected_strength": 1,
+    "expected_feedback": "Weak Password",
+    "test_case": "Sequential numbers descending"
+  },
+  {
+    "password": "asdfghjkl",
+    "expected_strength": 1,
+    "expected_feedback": "Weak Password",
+    "test_case": "Keyboard row pattern"
+  },
+  {
+    "password": "zxcvbnm123",
+    "expected_strength": 2,
+    "expected_feedback": "Moderate Password",
+    "test_case": "Keyboard pattern with numbers"
+  },
+  {
+    "password": "passw0rd",
+    "expected_strength": 2,
+    "expected_feedback": "Moderate Password",
+    "test_case": "Common substitution"
+  },
+  {
+    "password": "michael123",
+    "expected_strength": 2,
+    "expected_feedback": "Moderate Password",
+    "test_case": "Name with numbers"
+  },
+  {
+    "password": "Michael123!",
+    "expected_strength": 4,
+    "expected_feedback": "Strong Password",
+    "test_case": "Name with mixed case, numbers, and symbols"
+  }
+]

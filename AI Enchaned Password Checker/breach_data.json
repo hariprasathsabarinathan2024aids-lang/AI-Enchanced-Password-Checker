@@ -1,0 +1,272 @@
+[
+  {
+    "password": "123456",
+    "breach_count": 23597311,
+    "first_seen": "2007",
+    "severity": "critical"
+  },
+  {
+    "password": "password",
+    "breach_count": 3861493,
+    "first_seen": "2008",
+    "severity": "critical"
+  },
+  {
+    "password": "12345678",
+    "breach_count": 2889070,
+    "first_seen": "2009",
+    "severity": "critical"
+  },
+  {
+    "password": "qwerty",
+    "breach_count": 3810683,
+    "first_seen": "2010",
+    "severity": "critical"
+  },
+  {
+    "password": "abc123",
+    "breach_count": 2877297,
+    "first_seen": "2011",
+    "severity": "critical"
+  },
+  {
+    "password": "password1",
+    "breach_count": 2382619,
+    "first_seen": "2012",
+    "severity": "high"
+  },
+  {
+    "password": "admin",
+    "breach_count": 1866591,
+    "first_seen": "2013",
+    "severity": "high"
+  },
+  {
+    "password": "welcome",
+    "breach_count": 1543366,
+    "first_seen": "2014",
+    "severity": "high"
+  },
+  {
+    "password": "123456789",
+    "breach_count": 7870957,
+    "first_seen": "2008",
+    "severity": "critical"
+  },
+  {
+    "password": "12345",
+    "breach_count": 2420083,
+    "first_seen": "2009",
+    "severity": "critical"
+  },
+  {
+    "password": "1234567",
+    "breach_count": 1555804,
+    "first_seen": "2010",
+    "severity": "high"
+  },
+  {
+    "password": "password123",
+    "breach_count": 1313666,
+    "first_seen": "2015",
+    "severity": "high"
+  },
+  {
+    "password": "1234567890",
+    "breach_count": 1121313,
+    "first_seen": "2011",
+    "severity": "high"
+  },
+  {
+    "password": "1234",
+    "breach_count": 985214,
+    "first_seen": "2012",
+    "severity": "high"
+  },
+  {
+    "password": "111111",
+    "breach_count": 3036136,
+    "first_seen": "2013",
+    "severity": "critical"
+  },
+  {
+    "password": "letmein",
+    "breach_count": 433264,
+    "first_seen": "2014",
+    "severity": "medium"
+  },
+  {
+    "password": "sunshine",
+    "breach_count": 395240,
+    "first_seen": "2015",
+    "severity": "medium"
+  },
+  {
+    "password": "qwerty123",
+    "breach_count": 308483,
+    "first_seen": "2016",
+    "severity": "medium"
+  },
+  {
+    "password": "football",
+    "breach_count": 280877,
+    "first_seen": "2017",
+    "severity": "medium"
+  },
+  {
+    "password": "iloveyou",
+    "breach_count": 1635810,
+    "first_seen": "2018",
+    "severity": "high"
+  },
+  {
+    "password": "princess",
+    "breach_count": 209632,
+    "first_seen": "2019",
+    "severity": "medium"
+  },
+  {
+    "password": "welcome123",
+    "breach_count": 189421,
+    "first_seen": "2020",
+    "severity": "medium"
+  },
+  {
+    "password": "monkey",
+    "breach_count": 425987,
+    "first_seen": "2021",
+    "severity": "medium"
+  },
+  {
+    "password": "dragon",
+    "breach_count": 237619,
+    "first_seen": "2022",
+    "severity": "medium"
+  },
+  {
+    "password": "master",
+    "breach_count": 226881,
+    "first_seen": "2023",
+    "severity": "medium"
+  },
+  {
+    "password": "trustno1",
+    "breach_count": 198437,
+    "first_seen": "2024",
+    "severity": "medium"
+  },
+  {
+    "password": "654321",
+    "breach_count": 2744388,
+    "first_seen": "2025",
+    "severity": "critical"
+  },
+  {
+    "password": "superman",
+    "breach_count": 173929,
+    "first_seen": "2016",
+    "severity": "medium"
+  },
+  {
+    "password": "batman",
+    "breach_count": 145832,
+    "first_seen": "2017",
+    "severity": "medium"
+  },
+  {
+    "password": "michael",
+    "breach_count": 425671,
+    "first_seen": "2018",
+    "severity": "medium"
+  },
+  {
+    "password": "jennifer",
+    "breach_count": 326547,
+    "first_seen": "2019",
+    "severity": "medium"
+  },
+  {
+    "password": "jordan",
+    "breach_count": 284396,
+    "first_seen": "2020",
+    "severity": "medium"
+  },
+  {
+    "password": "michelle",
+    "breach_count": 298765,
+    "first_seen": "2021",
+    "severity": "medium"
+  },
+  {
+    "password": "daniel",
+    "breach_count": 257843,
+    "first_seen": "2022",
+    "severity": "medium"
+  },
+  {
+    "password": "jessica",
+    "breach_count": 234987,
+    "first_seen": "2023",
+    "severity": "medium"
+  },
+  {
+    "password": "charlie",
+    "breach_count": 189654,
+    "first_seen": "2024",
+    "severity": "medium"
+  },
+  {
+    "password": "root",
+    "breach_count": 1456789,
+    "first_seen": "2007",
+    "severity": "high"
+  },
+  {
+    "password": "guest",
+    "breach_count": 987654,
+    "first_seen": "2008",
+    "severity": "high"
+  },
+  {
+    "password": "test",
+    "breach_count": 765432,
+    "first_seen": "2009",
+    "severity": "high"
+  },
+  {
+    "password": "admin123",
+    "breach_count": 543210,
+    "first_seen": "2010",
+    "severity": "medium"
+  },
+  {
+    "password": "user",
+    "breach_count": 432109,
+    "first_seen": "2011",
+    "severity": "medium"
+  },
+  {
+    "password": "pass",
+    "breach_count": 321098,
+    "first_seen": "2012",
+    "severity": "medium"
+  },
+  {
+    "password": "love",
+    "breach_count": 298765,
+    "first_seen": "2013",
+    "severity": "medium"
+  },
+  {
+    "password": "secret",
+    "breach_count": 187654,
+    "first_seen": "2014",
+    "severity": "medium"
+  },
+  {
+    "password": "access",
+    "breach_count": 165432,
+    "first_seen": "2015",
+    "severity": "medium"
+  }
+]

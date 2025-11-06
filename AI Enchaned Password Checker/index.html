@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-Enhanced Password Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>🤖 AI-Enhanced Password Checker</h2>
+    <input type="password" id="password" placeholder="Enter password">
+    <div class="show-pass">
+      <input type="checkbox" id="togglePass"> Show Password
+    </div>
+    <div class="strength-bar"><div class="strength" id="strength"></div></div>
+    <div class="score-display">
+      <span>AI Score: <span id="aiScore">0</span>/100</span>
+    </div>
+    <div class="feedback-section">
+      <p id="feedback">Type a password...</p>
+      <div id="suggestions" class="suggestions"></div>
+    </div>
+    <div class="analysis" id="analysis"></div>
+  </div>
+
+  <script src="password-ai.js"></script>
+</body>
+</html>
